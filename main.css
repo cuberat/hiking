@@ -1,5 +1,9 @@
 body {
-    font-size: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
     min-height: 100vh;
     color: #e7eaf6;
     background: radial-gradient(circle at top, rgba(33, 100, 255, .18), transparent 28%), radial-gradient(circle at 80% 15%, rgba(139, 92, 246, .24), transparent 24%), linear-gradient(180deg, #05060d, #0d1020);
@@ -14,21 +18,35 @@ a,
 a:link,
 a:visited {
     color: #91b4ff;
+    text-decoration: underline;
+    text-decoration-color: rgba(145, 180, 255, 0.42);
+    text-underline-offset: 0.15em;
 }
 
 a:hover,
 a:focus {
     color: #c4d5ff;
+    text-decoration-color: currentColor;
 }
 
 h1, h2, h3, h4, h5, h6,
 .title {
-    /* color: #f4f6ff; */
-    color: #b9c2ff;
+    color: #f4f6ff;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+}
+
+h2 {
+    margin-top: 0.75em;
+    margin-bottom: 0.75em;
 }
 
 p, dt, dd {
     color: #d7daea;
+}
+
+li {
+    margin-bottom: 0.25em;
 }
 
 hr {
@@ -37,15 +55,44 @@ hr {
 
 /* overrides for bootstrap */
 .dropdown {
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .title {
-    font-size: 24px;
+    font-size: 28px;
 }
 
 .row {
-    font-size: 16px;
+    font-size: 18px;
+}
+
+.container,
+.container-fluid {
+    max-width: 1180px;
+}
+
+.container-fluid {
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+.container-fluid p,
+.container-fluid li,
+.container-fluid dt,
+.container-fluid dd {
+    max-width: 75ch;
+}
+
+::selection {
+    color: #fff;
+    background: #3d62b3;
+}
+
+a:focus,
+button:focus,
+.navbar-toggle:focus {
+    outline: 3px solid rgba(145, 180, 255, 0.72);
+    outline-offset: 3px;
 }
 
 .navbar-inverse {
@@ -55,10 +102,13 @@ hr {
 .navbar-default {
   background-color: rgba(5, 6, 13, 0.92);
   border-color: rgba(231, 234, 246, 0.12);
+  min-height: 52px;
 }
 .navbar-default .navbar-nav > li > a,
 .navbar-default .navbar-brand {
   color: #cbd2e8;
+  font-size: 16px;
+  line-height: 1.4;
 }
 .navbar-default .navbar-nav > li > a:hover,
 .navbar-default .navbar-nav > li > a:focus,
@@ -147,6 +197,21 @@ hr {
   background-color: #080808;
 }
 @media (max-width: 767px) {
+  body,
+  .dropdown,
+  .row {
+    font-size: 16px;
+  }
+
+  .container-fluid {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  h2 {
+    margin-top: 0.5em;
+  }
+
   .navbar-inverse .navbar-nav .open .dropdown-menu > .dropdown-header {
     border-color: #080808;
   }
