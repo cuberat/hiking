@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Hiking favicon</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1686c9"/>
+      <stop offset="1" stop-color="#9be2df"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#sky)"/>
+  <circle cx="24" cy="8" r="4" fill="#ffd35a"/>
+  <path d="M0 22 9 11l5 6 5-8 13 15v8H0Z" fill="#e9f5f4"/>
+  <path d="m9 11 2.1 2.6L9 13.2l-2 2.4Zm10-2 3.1 4-3.1-1.5-3.1 2.2Z" fill="#5b9bc0"/>
+  <path d="M0 23 8 17l5 4 6-6 13 10v7H0Z" fill="#247c70"/>
+  <path d="M0 27 8 22l5 4 7-5 12 7v4H0Z" fill="#145b55"/>
+  <path d="M3 27 6 20l3 7Zm20 3 3-8 3 8Z" fill="#0d4546"/>
+  <circle cx="14.5" cy="17.2" r="1.35" fill="#102b43"/>
+  <path d="M13.4 18.7 12 22l2.2 1.1 1.3-3.2 1.8 2.5 1.2-.8-2.2-3.4-2.9-.5Z" fill="#102b43"/>
+  <path d="m13 19.4-2 2.2m5.2-2.1 1.4 2.1" fill="none" stroke="#102b43" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="m18.8 20.2 1.1 8" fill="none" stroke="#102b43" stroke-width=".9" stroke-linecap="round"/>
+</svg>
