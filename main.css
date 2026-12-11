@@ -1,5 +1,38 @@
 body {
     font-size: 16px;
+    min-height: 100vh;
+    color: #e7eaf6;
+    background: radial-gradient(circle at top, rgba(33, 100, 255, .18), transparent 28%), radial-gradient(circle at 80% 15%, rgba(139, 92, 246, .24), transparent 24%), linear-gradient(180deg, #05060d, #0d1020);
+    background-attachment: fixed;
+}
+
+html {
+    background: #05060d;
+}
+
+a,
+a:link,
+a:visited {
+    color: #91b4ff;
+}
+
+a:hover,
+a:focus {
+    color: #c4d5ff;
+}
+
+h1, h2, h3, h4, h5, h6,
+.title {
+    /* color: #f4f6ff; */
+    color: #b9c2ff;
+}
+
+p, dt, dd {
+    color: #d7daea;
+}
+
+hr {
+    border-top-color: rgba(231, 234, 246, 0.16);
 }
 
 /* overrides for bootstrap */
@@ -16,9 +49,51 @@ body {
 }
 
 .navbar-inverse {
-    /* background-color: #222; */
-    background-color: #2c85b4;;
-  border-color: #080808;
+  background-color: rgba(5, 6, 13, 0.92);
+  border-color: rgba(231, 234, 246, 0.12);
+}
+.navbar-default {
+  background-color: rgba(5, 6, 13, 0.92);
+  border-color: rgba(231, 234, 246, 0.12);
+}
+.navbar-default .navbar-nav > li > a,
+.navbar-default .navbar-brand {
+  color: #cbd2e8;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #fff;
+  background-color: transparent;
+}
+.navbar-default .navbar-toggle {
+  border-color: rgba(231, 234, 246, 0.24);
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: rgba(231, 234, 246, 0.08);
+}
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #e7eaf6;
+}
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  color: #fff;
+  background-color: rgba(231, 234, 246, 0.08);
+}
+.dropdown-menu {
+  background-color: #121526;
+  border-color: rgba(231, 234, 246, 0.16);
+}
+.dropdown-menu > li > a {
+  color: #d7daea;
+}
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+  color: #fff;
+  background-color: rgba(145, 180, 255, 0.14);
 }
 .navbar-inverse .navbar-brand {
   color: #9d9d9d;
